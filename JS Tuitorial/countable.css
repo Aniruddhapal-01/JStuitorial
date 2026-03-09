@@ -1,0 +1,28 @@
+/* #countable{
+    display: block;
+    text-align: center;
+    font-size: 10em;
+    font-family:Helvetica;
+}
+#btncontainer{
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+}
+.btns{
+    height: 40px;
+    width: 120px;
+    border: 2px solid black;
+    border-radius: 20px;
+    background-color:  rgb(123, 123, 236);
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+    font-size: large;
+    cursor: pointer;
+    transition: background-color 0.25s;
+}
+.btns:hover{
+    background-color: blue;
+    box-shadow: 0px 0px 5px black;
+} */

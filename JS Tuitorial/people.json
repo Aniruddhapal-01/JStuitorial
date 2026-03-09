@@ -1,0 +1,22 @@
+[
+    {
+        "name" : "Aniruddha" ,
+        "age" : 21 ,
+        "isEmployed" : false
+    },
+    {
+        "name" : "Aniket" ,
+        "age" : 27 ,
+        "isEmployed" : true
+    },
+    {
+        "name" : "Anirban" ,
+        "age" : 20 ,
+        "isEmployed" : true
+    },
+    {
+        "name" : "Animita" ,
+        "age" : 26 ,
+        "isEmployed" : false
+    }
+]
